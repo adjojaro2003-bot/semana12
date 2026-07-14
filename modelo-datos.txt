@@ -1,0 +1,19 @@
+MODELO DE DATOS SIMPLE
+
+Entidad: Causa
+- id: Identificador único de la causa.
+- titulo: Nombre o título de la petición.
+- descripcion: Explicación de la causa o problema.
+- fecha: Fecha en que se creó la causa.
+
+¿Para qué sirve?
+La entidad Causa almacena la información principal de cada petición creada por un ciudadano.
+
+Entidad: Apoyo
+- id: Identificador único del apoyo.
+- causa_id: Identificador de la causa a la que pertenece el apoyo.
+- nombre: Nombre de la persona que apoya la causa.
+- fecha: Fecha en que se registró el apoyo.
+
+¿Para qué sirve?
+La entidad Apoyo registra a las personas que respaldan una causa y permite contar el número de apoyos obtenidos.
